@@ -1,9 +1,9 @@
 {
 	"info": {
-		"_postman_id": "998242e8-0cb5-4f26-ad5d-3a6ced338b25",
+		"_postman_id": "0cce145d-cf63-4826-ba13-3fcc1128b959",
 		"name": "WebOs",
-		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
-		"_exporter_id": "42542847"
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40834553"
 	},
 	"item": [
 		{
@@ -75,9 +75,123 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/screenRegiToken"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/screenRegiToken",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"screenRegiToken"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Screen Registration Token",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "device_id",
+									"value": "3333",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/screenRegiToken",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"screenRegiToken"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 08:08:20 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "59"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 10:08:20 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"random_number\": \"3i9m6u\",\n    \"bearer_token\": \"1604|UImVqhI5OUYpYUQRJm3rRV6yLnLM1eQNgwgBMmnm\"\n}"
+				}
+			]
 		},
 		{
 			"name": "Update Screen Registration Token",
@@ -149,9 +263,178 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/updateScreenRegiToken"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/updateScreenRegiToken",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"updateScreenRegiToken"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Update Screen Registration Token",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "device_id",
+									"value": "123",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "14454sdad",
+									"type": "text"
+								},
+								{
+									"key": "device_model",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "device_os",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "device_manufacturer",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "apk_version",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "sdk_version",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "private_ip",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "public_ip",
+									"value": "45664",
+									"type": "text"
+								},
+								{
+									"key": "screen_id",
+									"value": "{{random_number}}",
+									"type": "text"
+								},
+								{
+									"key": "mac_address",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/updateScreenRegiToken",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"updateScreenRegiToken"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 08:08:40 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "58"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 10:08:40 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"data updated\"\n}"
+				}
+			]
 		},
 		{
 			"name": "Composition Status Check",
@@ -173,9 +456,128 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/compositionStatusCheck"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/compositionStatusCheck",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"compositionStatusCheck"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Composition Status Check",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "device_id",
+									"value": "{{device_id}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/compositionStatusCheck",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"compositionStatusCheck"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 08:11:41 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "59"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 10:11:41 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Composition activated for your device\"\n}"
+				}
+			]
 		},
 		{
 			"name": "Screen Details by Device ID",
@@ -197,9 +599,136 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/screenDetailsBydeviceId"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/screenDetailsBydeviceId",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"screenDetailsBydeviceId"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Screen Details by Device ID",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "device_id",
+									"value": "{{device_id}}",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/screenDetailsBydeviceId",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"screenDetailsBydeviceId"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 08:12:19 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "58"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 10:12:19 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Record found successfully\",\n    \"data\": {\n        \"id\": 2587,\n        \"position\": 3,\n        \"title\": \"Ads\",\n        \"description\": \"Ads\",\n        \"url\": null,\n        \"tag\": null,\n        \"duration\": \"10\",\n        \"associated_schedule\": null,\n        \"orientation\": \"Landscape\",\n        \"createdBy\": \"44\",\n        \"parentId\": 44,\n        \"assignedBy\": \"0\",\n        \"assignedTo\": \"0\",\n        \"media_id\": 901,\n        \"media_start_date_time\": null,\n        \"media_end_date_time\": null,\n        \"media_active_flag\": 1,\n        \"composition_active_flag\": 1,\n        \"layout_type\": \"layout2\",\n        \"composition_id\": \"Youtube_zone2\",\n        \"zone_type\": \"zone1\",\n        \"app_type\": \"youtube\",\n        \"is_music_play\": null,\n        \"is_saved\": 1,\n        \"is_rtsp_audio\": 0,\n        \"custom_layout_id\": null,\n        \"status\": 1,\n        \"created_at\": \"2025-03-19 06:54:27\",\n        \"updated_at\": \"2025-03-19 06:54:27\"\n    }\n}"
+				}
+			]
 		},
 		{
 			"name": "Composition Details by ID",
@@ -216,14 +745,239 @@
 					"urlencoded": [
 						{
 							"key": "composition_id",
-							"value": "{{device_id}}",
+							"value": "layout4-Test",
 							"type": "text"
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/compositionDetailsById"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/compositionDetailsById",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"compositionDetailsById"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Composition Details by ID",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "composition_id",
+									"value": "layout4-Test",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/compositionDetailsById",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"compositionDetailsById"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 12:21:18 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "57"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 14:21:18 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Record found successfully\",\n    \"data\": {\n        \"id\": 2621,\n        \"position\": 0,\n        \"title\": \"auli\",\n        \"description\": \"auli\",\n        \"url\": \"apps/weather.svg\",\n        \"tag\": null,\n        \"duration\": \"35\",\n        \"associated_schedule\": null,\n        \"orientation\": \"Landscape\",\n        \"createdBy\": \"44\",\n        \"parentId\": 44,\n        \"assignedBy\": \"0\",\n        \"assignedTo\": \"0\",\n        \"media_id\": 900,\n        \"media_start_date_time\": null,\n        \"media_end_date_time\": null,\n        \"media_active_flag\": 1,\n        \"composition_active_flag\": 1,\n        \"layout_type\": \"layout1\",\n        \"composition_id\": \"layout4-Test\",\n        \"zone_type\": \"zone1\",\n        \"app_type\": \"weather\",\n        \"is_music_play\": null,\n        \"is_saved\": 1,\n        \"is_rtsp_audio\": 0,\n        \"custom_layout_id\": 0,\n        \"status\": 1,\n        \"created_at\": \"2025-04-04T12:27:50.000000Z\",\n        \"updated_at\": \"2025-04-04T12:27:50.000000Z\",\n        \"mediatype\": \"weather\",\n        \"playtime_seconds\": null\n    }\n}"
+				},
+				{
+					"name": "Composition Details by ID",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "composition_id",
+									"value": "layout4-Test",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/compositionDetailsById",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"compositionDetailsById"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 12:23:52 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "57"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 14:23:52 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Record found successfully\",\n    \"data\": {\n        \"id\": 2621,\n        \"position\": 0,\n        \"title\": \"auli\",\n        \"description\": \"auli\",\n        \"url\": \"apps/weather.svg\",\n        \"tag\": null,\n        \"duration\": \"35\",\n        \"associated_schedule\": null,\n        \"orientation\": \"Landscape\",\n        \"createdBy\": \"44\",\n        \"parentId\": 44,\n        \"assignedBy\": \"0\",\n        \"assignedTo\": \"0\",\n        \"media_id\": 900,\n        \"media_start_date_time\": null,\n        \"media_end_date_time\": null,\n        \"media_active_flag\": 1,\n        \"composition_active_flag\": 1,\n        \"layout_type\": \"layout1\",\n        \"composition_id\": \"layout4-Test\",\n        \"zone_type\": \"zone1\",\n        \"app_type\": \"weather\",\n        \"is_music_play\": null,\n        \"is_saved\": 1,\n        \"is_rtsp_audio\": 0,\n        \"custom_layout_id\": 0,\n        \"status\": 1,\n        \"created_at\": \"2025-04-04T12:27:50.000000Z\",\n        \"updated_at\": \"2025-04-04T12:27:50.000000Z\",\n        \"mediatype\": \"weather\",\n        \"playtime_seconds\": null\n    }\n}"
+				}
+			]
 		},
 		{
 			"name": "Composition Details by Composition ID",
@@ -240,14 +994,133 @@
 					"urlencoded": [
 						{
 							"key": "composition_id",
-							"value": "123",
+							"value": "layout4-Test",
 							"type": "text"
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/compositionDetailsByCompositionId"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/compositionDetailsByCompositionId",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"compositionDetailsByCompositionId"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Composition Details by Composition ID",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "composition_id",
+									"value": "layout4-Test",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/compositionDetailsByCompositionId",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"compositionDetailsByCompositionId"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 12:20:15 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "57"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 14:20:15 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Record found successfully\",\n    \"data\": [\n        {\n            \"id\": 2621,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 900,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"weather\",\n            \"type\": \"weather\",\n            \"title\": null,\n            \"description\": null,\n            \"url\": null,\n            \"apps_id\": 308,\n            \"app_name\": \"auli\",\n            \"app_url\": null,\n            \"app_cache\": null,\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": \"auli\",\n            \"weather_data\": \"{\\\"cod\\\":\\\"200\\\",\\\"message\\\":0,\\\"cnt\\\":40,\\\"list\\\":[{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 08:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.96,\\\"feels_like\\\":15.02,\\\"temp_min\\\":14.82,\\\"temp_max\\\":14.96,\\\"pressure\\\":1003,\\\"sea_level\\\":1003,\\\"grnd_level\\\":980,\\\"humidity\\\":96,\\\"temp_kf\\\":0.14},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":3.7,\\\"deg\\\":127,\\\"gust\\\":10.8},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.73},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-11 12:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 11:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.99,\\\"feels_like\\\":15.08,\\\"temp_min\\\":14.97,\\\"temp_max\\\":14.99,\\\"pressure\\\":1001,\\\"sea_level\\\":1001,\\\"grnd_level\\\":977,\\\"humidity\\\":97,\\\"temp_kf\\\":0.02},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":2.39,\\\"deg\\\":102,\\\"gust\\\":6.44},\\\"visibility\\\":9518,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":3.34},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-11 15:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 02:00 PM\\\",\\\"main\\\":{\\\"temp\\\":14.44,\\\"feels_like\\\":14.5,\\\"temp_min\\\":14.44,\\\"temp_max\\\":14.44,\\\"pressure\\\":998,\\\"sea_level\\\":998,\\\"grnd_level\\\":976,\\\"humidity\\\":98,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.42,\\\"deg\\\":132,\\\"gust\\\":6.66},\\\"visibility\\\":8052,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":3.63},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-11 18:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 05:00 PM\\\",\\\"main\\\":{\\\"temp\\\":14.46,\\\"feels_like\\\":14.52,\\\"temp_min\\\":14.46,\\\"temp_max\\\":14.46,\\\"pressure\\\":1001,\\\"sea_level\\\":1001,\\\"grnd_level\\\":978,\\\"humidity\\\":98,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":76},\\\"wind\\\":{\\\"speed\\\":2.02,\\\"deg\\\":162,\\\"gust\\\":5.52},\\\"visibility\\\":10000,\\\"pop\\\":0.65,\\\"rain\\\":{\\\"3h\\\":0.39},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-11 21:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 08:00 PM\\\",\\\"main\\\":{\\\"temp\\\":14.89,\\\"feels_like\\\":14.89,\\\"temp_min\\\":14.89,\\\"temp_max\\\":14.89,\\\"pressure\\\":1002,\\\"sea_level\\\":1002,\\\"grnd_level\\\":980,\\\"humidity\\\":94,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":81},\\\"wind\\\":{\\\"speed\\\":4.15,\\\"deg\\\":162,\\\"gust\\\":10.22},\\\"visibility\\\":10000,\\\"pop\\\":0.77,\\\"rain\\\":{\\\"3h\\\":0.4},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-12 00:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/11\\\\/2025 11:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.79,\\\"feels_like\\\":10.38,\\\"temp_min\\\":10.79,\\\"temp_max\\\":10.79,\\\"pressure\\\":1005,\\\"sea_level\\\":1005,\\\"grnd_level\\\":982,\\\"humidity\\\":94,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":803,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"broken clouds\\\",\\\"icon\\\":\\\"04n\\\"}],\\\"clouds\\\":{\\\"all\\\":72},\\\"wind\\\":{\\\"speed\\\":3.1,\\\"deg\\\":176,\\\"gust\\\":10.93},\\\"visibility\\\":10000,\\\"pop\\\":0,\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-12 03:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 02:00 AM\\\",\\\"main\\\":{\\\"temp\\\":11.17,\\\"feels_like\\\":10.82,\\\"temp_min\\\":11.17,\\\"temp_max\\\":11.17,\\\"pressure\\\":1007,\\\"sea_level\\\":1007,\\\"grnd_level\\\":984,\\\"humidity\\\":95,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":803,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"broken clouds\\\",\\\"icon\\\":\\\"04d\\\"}],\\\"clouds\\\":{\\\"all\\\":74},\\\"wind\\\":{\\\"speed\\\":1.53,\\\"deg\\\":128,\\\"gust\\\":8.83},\\\"visibility\\\":10000,\\\"pop\\\":0,\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-12 06:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 05:00 AM\\\",\\\"main\\\":{\\\"temp\\\":12.99,\\\"feels_like\\\":12.67,\\\"temp_min\\\":12.99,\\\"temp_max\\\":12.99,\\\"pressure\\\":1007,\\\"sea_level\\\":1007,\\\"grnd_level\\\":985,\\\"humidity\\\":89,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":82},\\\"wind\\\":{\\\"speed\\\":3.8,\\\"deg\\\":169,\\\"gust\\\":8.42},\\\"visibility\\\":5907,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.82},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-12 09:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 08:00 AM\\\",\\\"main\\\":{\\\"temp\\\":12.85,\\\"feels_like\\\":12.54,\\\"temp_min\\\":12.85,\\\"temp_max\\\":12.85,\\\"pressure\\\":1007,\\\"sea_level\\\":1007,\\\"grnd_level\\\":985,\\\"humidity\\\":90,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":91},\\\"wind\\\":{\\\"speed\\\":3.87,\\\"deg\\\":145,\\\"gust\\\":9.63},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":4.51},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-12 12:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 11:00 AM\\\",\\\"main\\\":{\\\"temp\\\":13.16,\\\"feels_like\\\":12.86,\\\"temp_min\\\":13.16,\\\"temp_max\\\":13.16,\\\"pressure\\\":1008,\\\"sea_level\\\":1008,\\\"grnd_level\\\":986,\\\"humidity\\\":89,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":4.13,\\\"deg\\\":187,\\\"gust\\\":9.44},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":2.44},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-12 15:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 02:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.18,\\\"feels_like\\\":10.78,\\\"temp_min\\\":11.18,\\\"temp_max\\\":11.18,\\\"pressure\\\":1010,\\\"sea_level\\\":1010,\\\"grnd_level\\\":987,\\\"humidity\\\":93,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":99},\\\"wind\\\":{\\\"speed\\\":3.16,\\\"deg\\\":174,\\\"gust\\\":10.28},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":0.32},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-12 18:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 05:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.31,\\\"feels_like\\\":9.82,\\\"temp_min\\\":10.31,\\\"temp_max\\\":10.31,\\\"pressure\\\":1011,\\\"sea_level\\\":1011,\\\"grnd_level\\\":989,\\\"humidity\\\":93,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":3.27,\\\"deg\\\":160,\\\"gust\\\":10.54},\\\"visibility\\\":10000,\\\"pop\\\":0.97,\\\"rain\\\":{\\\"3h\\\":0.68},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-12 21:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 08:00 PM\\\",\\\"main\\\":{\\\"temp\\\":9.7,\\\"feels_like\\\":8.41,\\\"temp_min\\\":9.7,\\\"temp_max\\\":9.7,\\\"pressure\\\":1012,\\\"sea_level\\\":1012,\\\"grnd_level\\\":989,\\\"humidity\\\":95,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":804,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"overcast clouds\\\",\\\"icon\\\":\\\"04n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":2.59,\\\"deg\\\":148,\\\"gust\\\":9.9},\\\"visibility\\\":10000,\\\"pop\\\":0.69,\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-13 00:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/12\\\\/2025 11:00 PM\\\",\\\"main\\\":{\\\"temp\\\":8.92,\\\"feels_like\\\":7.74,\\\"temp_min\\\":8.92,\\\"temp_max\\\":8.92,\\\"pressure\\\":1013,\\\"sea_level\\\":1013,\\\"grnd_level\\\":990,\\\"humidity\\\":98,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":804,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"overcast clouds\\\",\\\"icon\\\":\\\"04n\\\"}],\\\"clouds\\\":{\\\"all\\\":93},\\\"wind\\\":{\\\"speed\\\":2.24,\\\"deg\\\":139,\\\"gust\\\":7.78},\\\"visibility\\\":10000,\\\"pop\\\":0,\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-13 03:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 02:00 AM\\\",\\\"main\\\":{\\\"temp\\\":10.17,\\\"feels_like\\\":9.75,\\\"temp_min\\\":10.17,\\\"temp_max\\\":10.17,\\\"pressure\\\":1015,\\\"sea_level\\\":1015,\\\"grnd_level\\\":992,\\\"humidity\\\":96,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":97},\\\"wind\\\":{\\\"speed\\\":2.32,\\\"deg\\\":148,\\\"gust\\\":7.42},\\\"visibility\\\":10000,\\\"pop\\\":0.69,\\\"rain\\\":{\\\"3h\\\":0.77},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-13 06:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 05:00 AM\\\",\\\"main\\\":{\\\"temp\\\":13.06,\\\"feels_like\\\":12.61,\\\"temp_min\\\":13.06,\\\"temp_max\\\":13.06,\\\"pressure\\\":1016,\\\"sea_level\\\":1016,\\\"grnd_level\\\":993,\\\"humidity\\\":84,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":4.01,\\\"deg\\\":171,\\\"gust\\\":7.69},\\\"visibility\\\":10000,\\\"pop\\\":0.77,\\\"rain\\\":{\\\"3h\\\":0.34},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-13 09:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 08:00 AM\\\",\\\"main\\\":{\\\"temp\\\":15.76,\\\"feels_like\\\":15.06,\\\"temp_min\\\":15.76,\\\"temp_max\\\":15.76,\\\"pressure\\\":1016,\\\"sea_level\\\":1016,\\\"grnd_level\\\":993,\\\"humidity\\\":64,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":93},\\\"wind\\\":{\\\"speed\\\":3.14,\\\"deg\\\":188,\\\"gust\\\":6.01},\\\"visibility\\\":10000,\\\"pop\\\":0.94,\\\"rain\\\":{\\\"3h\\\":0.78},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-13 12:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 11:00 AM\\\",\\\"main\\\":{\\\"temp\\\":15.32,\\\"feels_like\\\":14.84,\\\"temp_min\\\":15.32,\\\"temp_max\\\":15.32,\\\"pressure\\\":1016,\\\"sea_level\\\":1016,\\\"grnd_level\\\":994,\\\"humidity\\\":74,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":38},\\\"wind\\\":{\\\"speed\\\":3.19,\\\"deg\\\":166,\\\"gust\\\":6.17},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":0.97},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-13 15:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 02:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.78,\\\"feels_like\\\":10.39,\\\"temp_min\\\":10.78,\\\"temp_max\\\":10.78,\\\"pressure\\\":1017,\\\"sea_level\\\":1017,\\\"grnd_level\\\":994,\\\"humidity\\\":95,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":61},\\\"wind\\\":{\\\"speed\\\":1.46,\\\"deg\\\":135,\\\"gust\\\":1.06},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.62},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-13 18:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 05:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.63,\\\"feels_like\\\":10.18,\\\"temp_min\\\":10.63,\\\"temp_max\\\":10.63,\\\"pressure\\\":1017,\\\"sea_level\\\":1017,\\\"grnd_level\\\":994,\\\"humidity\\\":93,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.21,\\\"deg\\\":100,\\\"gust\\\":1.12},\\\"visibility\\\":10000,\\\"pop\\\":0.28,\\\"rain\\\":{\\\"3h\\\":0.19},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-13 21:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 08:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.16,\\\"feels_like\\\":9.66,\\\"temp_min\\\":10.16,\\\"temp_max\\\":10.16,\\\"pressure\\\":1016,\\\"sea_level\\\":1016,\\\"grnd_level\\\":993,\\\"humidity\\\":93,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":804,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"overcast clouds\\\",\\\"icon\\\":\\\"04n\\\"}],\\\"clouds\\\":{\\\"all\\\":99},\\\"wind\\\":{\\\"speed\\\":1.27,\\\"deg\\\":90,\\\"gust\\\":1.33},\\\"visibility\\\":10000,\\\"pop\\\":0,\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-14 00:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/13\\\\/2025 11:00 PM\\\",\\\"main\\\":{\\\"temp\\\":9.81,\\\"feels_like\\\":9.81,\\\"temp_min\\\":9.81,\\\"temp_max\\\":9.81,\\\"pressure\\\":1015,\\\"sea_level\\\":1015,\\\"grnd_level\\\":993,\\\"humidity\\\":97,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":98},\\\"wind\\\":{\\\"speed\\\":1.33,\\\"deg\\\":62,\\\"gust\\\":4.79},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":2.23},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-14 03:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 02:00 AM\\\",\\\"main\\\":{\\\"temp\\\":11.05,\\\"feels_like\\\":10.72,\\\"temp_min\\\":11.05,\\\"temp_max\\\":11.05,\\\"pressure\\\":1016,\\\"sea_level\\\":1016,\\\"grnd_level\\\":993,\\\"humidity\\\":96,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":99},\\\"wind\\\":{\\\"speed\\\":2.23,\\\"deg\\\":120,\\\"gust\\\":7.38},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":0.82},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-14 06:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 05:00 AM\\\",\\\"main\\\":{\\\"temp\\\":12.33,\\\"feels_like\\\":11.99,\\\"temp_min\\\":12.33,\\\"temp_max\\\":12.33,\\\"pressure\\\":1015,\\\"sea_level\\\":1015,\\\"grnd_level\\\":993,\\\"humidity\\\":91,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":804,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"overcast clouds\\\",\\\"icon\\\":\\\"04d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":2.53,\\\"deg\\\":102,\\\"gust\\\":5.02},\\\"visibility\\\":10000,\\\"pop\\\":0,\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-14 09:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 08:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.96,\\\"feels_like\\\":14.55,\\\"temp_min\\\":14.96,\\\"temp_max\\\":14.96,\\\"pressure\\\":1014,\\\"sea_level\\\":1014,\\\"grnd_level\\\":992,\\\"humidity\\\":78,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":2.57,\\\"deg\\\":111,\\\"gust\\\":4.53},\\\"visibility\\\":10000,\\\"pop\\\":0.33,\\\"rain\\\":{\\\"3h\\\":0.45},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-14 12:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 11:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.2,\\\"feels_like\\\":13.97,\\\"temp_min\\\":14.2,\\\"temp_max\\\":14.2,\\\"pressure\\\":1013,\\\"sea_level\\\":1013,\\\"grnd_level\\\":990,\\\"humidity\\\":88,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.58,\\\"deg\\\":94,\\\"gust\\\":4.28},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.87},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-14 15:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 02:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.91,\\\"feels_like\\\":11.69,\\\"temp_min\\\":11.91,\\\"temp_max\\\":11.91,\\\"pressure\\\":1012,\\\"sea_level\\\":1012,\\\"grnd_level\\\":989,\\\"humidity\\\":97,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":0.52,\\\"deg\\\":168,\\\"gust\\\":0.66},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":3.21},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-14 18:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 05:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.52,\\\"feels_like\\\":11.31,\\\"temp_min\\\":11.52,\\\"temp_max\\\":11.52,\\\"pressure\\\":1010,\\\"sea_level\\\":1010,\\\"grnd_level\\\":987,\\\"humidity\\\":99,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.11,\\\"deg\\\":5,\\\"gust\\\":1.44},\\\"visibility\\\":4381,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":7.27},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-14 21:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 08:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.18,\\\"feels_like\\\":10.94,\\\"temp_min\\\":11.18,\\\"temp_max\\\":11.18,\\\"pressure\\\":1006,\\\"sea_level\\\":1006,\\\"grnd_level\\\":984,\\\"humidity\\\":99,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.98,\\\"deg\\\":3,\\\"gust\\\":5.89},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":6.46},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-15 00:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/14\\\\/2025 11:00 PM\\\",\\\"main\\\":{\\\"temp\\\":10.97,\\\"feels_like\\\":10.68,\\\"temp_min\\\":10.97,\\\"temp_max\\\":10.97,\\\"pressure\\\":1004,\\\"sea_level\\\":1004,\\\"grnd_level\\\":981,\\\"humidity\\\":98,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.53,\\\"deg\\\":307,\\\"gust\\\":4.23},\\\"visibility\\\":10000,\\\"pop\\\":0.86,\\\"rain\\\":{\\\"3h\\\":1.2},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-15 03:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 02:00 AM\\\",\\\"main\\\":{\\\"temp\\\":10.6,\\\"feels_like\\\":10.22,\\\"temp_min\\\":10.6,\\\"temp_max\\\":10.6,\\\"pressure\\\":1003,\\\"sea_level\\\":1003,\\\"grnd_level\\\":980,\\\"humidity\\\":96,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":804,\\\"main\\\":\\\"Clouds\\\",\\\"description\\\":\\\"overcast clouds\\\",\\\"icon\\\":\\\"04d\\\"}],\\\"clouds\\\":{\\\"all\\\":85},\\\"wind\\\":{\\\"speed\\\":1.2,\\\"deg\\\":223,\\\"gust\\\":2},\\\"visibility\\\":10000,\\\"pop\\\":0.65,\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-15 06:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 05:00 AM\\\",\\\"main\\\":{\\\"temp\\\":13.86,\\\"feels_like\\\":13.47,\\\"temp_min\\\":13.86,\\\"temp_max\\\":13.86,\\\"pressure\\\":1002,\\\"sea_level\\\":1002,\\\"grnd_level\\\":980,\\\"humidity\\\":83,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":55},\\\"wind\\\":{\\\"speed\\\":2.61,\\\"deg\\\":212,\\\"gust\\\":3.88},\\\"visibility\\\":10000,\\\"pop\\\":0.21,\\\"rain\\\":{\\\"3h\\\":0.17},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-15 09:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 08:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.71,\\\"feels_like\\\":14.17,\\\"temp_min\\\":14.71,\\\"temp_max\\\":14.71,\\\"pressure\\\":1001,\\\"sea_level\\\":1001,\\\"grnd_level\\\":979,\\\"humidity\\\":74,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":76},\\\"wind\\\":{\\\"speed\\\":3.87,\\\"deg\\\":193,\\\"gust\\\":6.47},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":0.89},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-15 12:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 11:00 AM\\\",\\\"main\\\":{\\\"temp\\\":14.88,\\\"feels_like\\\":14.15,\\\"temp_min\\\":14.88,\\\"temp_max\\\":14.88,\\\"pressure\\\":1000,\\\"sea_level\\\":1000,\\\"grnd_level\\\":978,\\\"humidity\\\":66,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":0.87,\\\"deg\\\":187,\\\"gust\\\":4.07},\\\"visibility\\\":10000,\\\"pop\\\":0.2,\\\"rain\\\":{\\\"3h\\\":0.1},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-15 15:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 02:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.24,\\\"feels_like\\\":10.95,\\\"temp_min\\\":11.24,\\\"temp_max\\\":11.24,\\\"pressure\\\":999,\\\"sea_level\\\":999,\\\"grnd_level\\\":976,\\\"humidity\\\":97,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":2.51,\\\"deg\\\":79,\\\"gust\\\":8.83},\\\"visibility\\\":4722,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":3.91},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-15 18:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 05:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.96,\\\"feels_like\\\":11.72,\\\"temp_min\\\":11.96,\\\"temp_max\\\":11.96,\\\"pressure\\\":998,\\\"sea_level\\\":998,\\\"grnd_level\\\":976,\\\"humidity\\\":96,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":3.22,\\\"deg\\\":133,\\\"gust\\\":9.19},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.43},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-15 21:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 08:00 PM\\\",\\\"main\\\":{\\\"temp\\\":12.32,\\\"feels_like\\\":12.14,\\\"temp_min\\\":12.32,\\\"temp_max\\\":12.32,\\\"pressure\\\":997,\\\"sea_level\\\":997,\\\"grnd_level\\\":975,\\\"humidity\\\":97,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.64,\\\"deg\\\":127,\\\"gust\\\":6.28},\\\"visibility\\\":9471,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":1.45},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-16 00:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/15\\\\/2025 11:00 PM\\\",\\\"main\\\":{\\\"temp\\\":11.85,\\\"feels_like\\\":11.65,\\\"temp_min\\\":11.85,\\\"temp_max\\\":11.85,\\\"pressure\\\":996,\\\"sea_level\\\":996,\\\"grnd_level\\\":974,\\\"humidity\\\":98,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":501,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"moderate rain\\\",\\\"icon\\\":\\\"10n\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":0.92,\\\"deg\\\":111,\\\"gust\\\":2.9},\\\"visibility\\\":9577,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":3.72},\\\"sys\\\":{\\\"pod\\\":\\\"n\\\"},\\\"dt_txt\\\":\\\"2025-09-16 03:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/16\\\\/2025 02:00 AM\\\",\\\"main\\\":{\\\"temp\\\":12,\\\"feels_like\\\":11.79,\\\"temp_min\\\":12,\\\"temp_max\\\":12,\\\"pressure\\\":996,\\\"sea_level\\\":996,\\\"grnd_level\\\":974,\\\"humidity\\\":97,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":100},\\\"wind\\\":{\\\"speed\\\":1.64,\\\"deg\\\":146,\\\"gust\\\":4.66},\\\"visibility\\\":10000,\\\"pop\\\":1,\\\"rain\\\":{\\\"3h\\\":0.78},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-16 06:00:00\\\"},{\\\"dt\\\":\\\"09\\\\/16\\\\/2025 05:00 AM\\\",\\\"main\\\":{\\\"temp\\\":13.17,\\\"feels_like\\\":12.89,\\\"temp_min\\\":13.17,\\\"temp_max\\\":13.17,\\\"pressure\\\":997,\\\"sea_level\\\":997,\\\"grnd_level\\\":975,\\\"humidity\\\":90,\\\"temp_kf\\\":0},\\\"weather\\\":[{\\\"id\\\":500,\\\"main\\\":\\\"Rain\\\",\\\"description\\\":\\\"light rain\\\",\\\"icon\\\":\\\"10d\\\"}],\\\"clouds\\\":{\\\"all\\\":99},\\\"wind\\\":{\\\"speed\\\":1.81,\\\"deg\\\":138,\\\"gust\\\":3.33},\\\"visibility\\\":10000,\\\"pop\\\":0.8,\\\"rain\\\":{\\\"3h\\\":0.45},\\\"sys\\\":{\\\"pod\\\":\\\"d\\\"},\\\"dt_txt\\\":\\\"2025-09-16 09:00:00\\\"}],\\\"city\\\":{\\\"id\\\":3162475,\\\"name\\\":\\\"Auli\\\",\\\"coord\\\":{\\\"lat\\\":60.0345,\\\"lon\\\":11.3605},\\\"country\\\":\\\"NO\\\",\\\"population\\\":2638,\\\"timezone\\\":7200,\\\"sunrise\\\":\\\"09\\\\/11\\\\/2025 12:33 AM\\\",\\\"sunset\\\":\\\"09\\\\/11\\\\/2025 01:49 PM\\\"}}\",\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": \"celcius\",\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Landscape\",\n            \"properties\": \"\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2647,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 969,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"6b98_Aguadilla Golde\",\n            \"description\": \"Aguadilla Golden Hour Vertical\",\n            \"url\": \"19_courtney/68650fca8e43e_Aguadilla20Golden20H.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"d55634d1d81a9ab75683ef23b7739457\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 0.05KB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2659,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 970,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"image\",\n            \"type\": \"image\",\n            \"title\": \"db9c_Light Doesn't B\",\n            \"description\": \"Light Doesn't Bend that. Way\",\n            \"url\": \"19_courtney/68650ffe7d1d3_Light20Doesn27t20Ben.png\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"4f6e6fc8b3a2015e44f142d988503491\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \"3840*2160px 2.63MB image\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2671,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 971,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"d156_REO Gradient 4\",\n            \"description\": \"REO Gradient 4\",\n            \"url\": \"19_courtney/68650fff0d3d4_REO20Gradient204orig.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"13e75f15d0225dc69ce22b19d8e84568\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 37.93MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2683,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 972,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"b757_Lightbrush_Va1\",\n            \"description\": \"Lightbrush_Va1\",\n            \"url\": \"19_courtney/686512804a672_LightbrushVa1origina.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"d1bfa04415b7099a48a28a04310e32dc\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 63.02MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2695,\n            \"composition_position\": 0,\n            \"duration\": \"35\",\n            \"media_id\": 973,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"a808_REO Gradient 3\",\n            \"description\": \"REO Gradient 3\",\n            \"url\": \"19_courtney/686517b9e588b_REO20Gradient203orig.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"ce1c38d48fa22bc2dae13748b6bb1c55\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 13.89MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2715,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 982,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"6cc0_Synthtopia 001\",\n            \"description\": \"Synthtopia 001\",\n            \"url\": \"19_courtney/6890d6707bc0f_Synthtopiaoriginal.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"73235b74d38408aa2f13b629aa297285\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 30.22MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2727,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 983,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"3986_Observation and\",\n            \"description\": \"Observation and Light Lars Wander 2\",\n            \"url\": \"19_courtney/6890d793f38be_Observation20and20Li.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"4e5feb0d8e18b8ff923411345d5b5613\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 0.05KB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2739,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 985,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"ba0e_REO Gradient 2\",\n            \"description\": \"REO Gradient 2\",\n            \"url\": \"19_courtney/6890d866f0503_REO20Gradient202orig.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"4b7f056fd39120fa737be1e640ce2ae0\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 14.40MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2751,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 986,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"2480_Observation and\",\n            \"description\": \"Observation and Interaction Lars Wander 1\",\n            \"url\": \"19_courtney/6890d9c26c012_Observation20and20In.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"ec735c89a8f9c44e88b8dd23d0920a9f\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 2.07MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2763,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 988,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"ad1d_REO Gradient 1\",\n            \"description\": \"REO Gradient 1\",\n            \"url\": \"19_courtney/6890db908a6ca_Reo20gradientorigina.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"c7832783fa2814b0627bbb1378021ab4\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 19.81MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2827,\n            \"composition_position\": 0,\n            \"duration\": \"5\",\n            \"media_id\": 1008,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"video\",\n            \"type\": \"video\",\n            \"title\": \"22ce_Arcadia\",\n            \"description\": \"Arcadia\",\n            \"url\": \"19_courtney/68b874136f452_Arcadiaoriginal.mp4\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"fb291502ae66e58fd0e5b0aaeb6b8c89\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \" 4.48MB video\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2841,\n            \"composition_position\": 0,\n            \"duration\": \"77\",\n            \"media_id\": 901,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"youtube\",\n            \"type\": \"youtube\",\n            \"title\": null,\n            \"description\": null,\n            \"url\": null,\n            \"apps_id\": 309,\n            \"app_name\": \"Ads\",\n            \"app_url\": null,\n            \"app_cache\": null,\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": \"UCLxyhRCoJnRxyGan3YBHm6A\",\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": \"awU_WjdYyaM\",\n            \"youtube_video_durations\": \"77\",\n            \"orientation\": \"Portrait\",\n            \"properties\": \"\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        },\n        {\n            \"id\": 2842,\n            \"composition_position\": 0,\n            \"duration\": \"37\",\n            \"media_id\": 782,\n            \"layout_type\": \"layout1\",\n            \"composition_id\": \"layout4-Test\",\n            \"zone_type\": \"zone1\",\n            \"app_type\": \"image\",\n            \"type\": \"image\",\n            \"title\": \"ultra-hd-lord-sh\",\n            \"description\": \"ultra-hd-lord-sh\",\n            \"url\": \"36_Kak/ultra-hd-lord-sh.jpg\",\n            \"apps_id\": 0,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": null,\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"music_url\": \"[]\",\n            \"is_pause\": null,\n            \"channel_id\": null,\n            \"facebook_id\": null,\n            \"twitter_feeds\": null,\n            \"tweet_feeds\": null,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"orientation\": \"Portrait\",\n            \"properties\": \"480*557px 0.10MB image\",\n            \"is_rtsp_audio\": 0,\n            \"is_video_audio\": 0,\n            \"scroll_font_family\": 0\n        }\n    ]\n}"
+				}
+			]
 		},
 		{
 			"name": "Media Details by Media ID",
@@ -264,14 +1137,133 @@
 					"urlencoded": [
 						{
 							"key": "media_id",
-							"value": "123",
+							"value": "973",
 							"type": "text"
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/mediaDetailsByMediaId"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/mediaDetailsByMediaId",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"mediaDetailsByMediaId"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Media Details by Media ID",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "media_id",
+									"value": "973",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/mediaDetailsByMediaId",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"mediaDetailsByMediaId"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 12:22:38 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "57"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 14:22:38 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=100"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"Record found successfully\",\n    \"data\": [\n        {\n            \"id\": 973,\n            \"position\": 0,\n            \"media_start_time\": null,\n            \"media_end_time\": null,\n            \"is_media_active\": 1,\n            \"apps_id\": 0,\n            \"title\": \"a808_REO Gradient 3\",\n            \"description\": \"REO Gradient 3\",\n            \"url\": \"19_courtney/686517b9e588b_REO20Gradient203orig.mp4\",\n            \"tag\": null,\n            \"type\": \"video\",\n            \"playtime_seconds\": \"67\",\n            \"properties\": \" 13.89MB video\",\n            \"createdBy\": \"19\",\n            \"parentId\": 0,\n            \"assignedBy\": \"0\",\n            \"assignedTo\": \"0\",\n            \"status\": 1,\n            \"app_name\": null,\n            \"app_url\": null,\n            \"app_cache\": \"ce1c38d48fa22bc2dae13748b6bb1c55\",\n            \"text\": null,\n            \"text_color\": null,\n            \"text_style\": null,\n            \"background_color\": null,\n            \"scroll_speed\": null,\n            \"scroll_direction\": null,\n            \"scroll_font_size\": null,\n            \"scroll_font_family\": null,\n            \"rss_url\": null,\n            \"timezone\": null,\n            \"location\": null,\n            \"weather_location\": null,\n            \"weather_data\": null,\n            \"weather_lat\": null,\n            \"weather_lng\": null,\n            \"temp_unit\": null,\n            \"forcast\": null,\n            \"animation\": null,\n            \"language\": null,\n            \"search_type\": null,\n            \"term\": null,\n            \"tweet_count_display\": 0,\n            \"slide_duration\": 0,\n            \"theme\": null,\n            \"moderation\": 0,\n            \"authenticated_user\": null,\n            \"twitter_id\": 0,\n            \"facebook_id\": null,\n            \"twitter_search_user_data\": null,\n            \"facebook_user_data\": null,\n            \"twitter_feed_provider_id\": 0,\n            \"get_all_info\": \"{\\\"GETID3_VERSION\\\":\\\"1.9.23-202310190849\\\",\\\"filesize\\\":14569564,\\\"filepath\\\":\\\"\\\\/var\\\\/www\\\\/html\\\\/public\\\\/images\\\\/19_courtney\\\",\\\"filename\\\":\\\"686517b9e588b_REO20Gradient203orig.mp4\\\",\\\"filenamepath\\\":\\\"\\\\/var\\\\/www\\\\/html\\\\/public\\\\/images\\\\/19_courtney\\\\/686517b9e588b_REO20Gradient203orig.mp4\\\",\\\"avdataoffset\\\":64802,\\\"avdataend\\\":14569564,\\\"fileformat\\\":\\\"mp4\\\",\\\"audio\\\":{\\\"dataformat\\\":\\\"mp4\\\",\\\"bitrate\\\":2276,\\\"codec\\\":\\\"ISO\\\\/IEC 14496-3 AAC\\\",\\\"sample_rate\\\":48000,\\\"channels\\\":2,\\\"bits_per_sample\\\":16,\\\"lossless\\\":false,\\\"channelmode\\\":\\\"stereo\\\",\\\"compression_ratio\\\":0.0014817708333333334,\\\"streams\\\":[{\\\"dataformat\\\":\\\"mp4\\\",\\\"bitrate\\\":2276,\\\"codec\\\":\\\"ISO\\\\/IEC 14496-3 AAC\\\",\\\"sample_rate\\\":48000,\\\"channels\\\":2,\\\"bits_per_sample\\\":16,\\\"lossless\\\":false,\\\"channelmode\\\":\\\"stereo\\\",\\\"compression_ratio\\\":0.0014817708333333334}]},\\\"video\\\":{\\\"dataformat\\\":\\\"quicktime\\\",\\\"rotate\\\":0,\\\"resolution_x\\\":1920,\\\"resolution_y\\\":1080,\\\"fourcc\\\":\\\"avc1\\\",\\\"fourcc_lookup\\\":\\\"H.264\\\\/MPEG-4 AVC\\\",\\\"frame_rate\\\":30,\\\"bitrate\\\":1721198.572243346},\\\"tags\\\":{\\\"quicktime\\\":{\\\"encoding_tool\\\":[\\\"Lavf58.29.100\\\"]}},\\\"warning\\\":[\\\"Unknown QuickTime atom type: \\\\\\\"sgpd\\\\\\\" (73 67 70 64), 26 bytes at offset 64634\\\",\\\"Unknown QuickTime atom type: \\\\\\\"sbgp\\\\\\\" (73 62 67 70), 28 bytes at offset 64660\\\"],\\\"comments\\\":{\\\"language\\\":[\\\"English\\\"],\\\"encoding_tool\\\":[\\\"Lavf58.29.100\\\"]},\\\"encoding\\\":\\\"UTF-8\\\",\\\"mime_type\\\":\\\"video\\\\/mp4\\\",\\\"quicktime\\\":{\\\"hinting\\\":false,\\\"controller\\\":\\\"standard\\\",\\\"ftyp\\\":{\\\"hierarchy\\\":\\\"ftyp\\\",\\\"name\\\":\\\"ftyp\\\",\\\"size\\\":32,\\\"offset\\\":0,\\\"signature\\\":\\\"isom\\\",\\\"unknown_1\\\":512,\\\"fourcc\\\":\\\"isom\\\"},\\\"timestamps_unix\\\":{\\\"create\\\":{\\\"moov mvhd\\\":-2082844800,\\\"moov trak tkhd\\\":-2082844800,\\\"moov trak mdia mdhd\\\":-2082844800},\\\"modify\\\":{\\\"moov mvhd\\\":-2082844800,\\\"moov trak tkhd\\\":-2082844800,\\\"moov trak mdia mdhd\\\":-2082844800}},\\\"time_scale\\\":48000,\\\"display_scale\\\":1,\\\"video\\\":{\\\"rotate\\\":0,\\\"resolution_x\\\":1920,\\\"resolution_y\\\":1080,\\\"frame_rate\\\":30,\\\"frame_count\\\":2019},\\\"stts_framecount\\\":[2019,3156],\\\"audio\\\":{\\\"bitrate\\\":2276,\\\"codec\\\":\\\"mp4\\\",\\\"sample_rate\\\":48000,\\\"channels\\\":2,\\\"bit_depth\\\":16},\\\"comments\\\":{\\\"encoding_tool\\\":[\\\"Lavf58.29.100\\\"]},\\\"free\\\":{\\\"hierarchy\\\":\\\"free\\\",\\\"name\\\":\\\"free\\\",\\\"size\\\":8,\\\"offset\\\":64786},\\\"mdat\\\":{\\\"hierarchy\\\":\\\"mdat\\\",\\\"name\\\":\\\"mdat\\\",\\\"size\\\":14504770,\\\"offset\\\":64794},\\\"encoding\\\":\\\"UTF-8\\\"},\\\"playtime_seconds\\\":67.328,\\\"bitrate\\\":1723474.572243346,\\\"tags_html\\\":{\\\"quicktime\\\":{\\\"encoding_tool\\\":[\\\"Lavf58.29.100\\\"]}},\\\"playtime_string\\\":\\\"1:07\\\",\\\"comments_html\\\":{\\\"language\\\":[\\\"English\\\"],\\\"encoding_tool\\\":[\\\"Lavf58.29.100\\\"]}}\",\n            \"created_at\": \"2025-07-02T11:31:02.000000Z\",\n            \"updated_at\": null,\n            \"channel_id\": null,\n            \"username\": null,\n            \"youtube_video_count\": 0,\n            \"youtube_channel_data\": null,\n            \"youtube_video_ids\": null,\n            \"youtube_video_durations\": null,\n            \"template_id\": null\n        }\n    ]\n}"
+				}
+			]
 		},
 		{
 			"name": "Get Twitter API Data",
@@ -293,7 +1285,19 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/getTwitterApiData"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/getTwitterApiData",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"getTwitterApiData"
+					]
+				}
 			},
 			"response": []
 		},
@@ -322,9 +1326,133 @@
 						}
 					]
 				},
-				"url": "https://demo.cleartouchmedia.com/api/devicestatuschk"
+				"url": {
+					"raw": "https://demo.cleartouchmedia.com/api/devicestatuschk",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"cleartouchmedia",
+						"com"
+					],
+					"path": [
+						"api",
+						"devicestatuschk"
+					]
+				}
 			},
-			"response": []
+			"response": [
+				{
+					"name": "Device Status Check",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "device_id",
+									"value": "{{device_id}}",
+									"type": "text"
+								},
+								{
+									"key": "status",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://demo.cleartouchmedia.com/api/devicestatuschk",
+							"protocol": "https",
+							"host": [
+								"demo",
+								"cleartouchmedia",
+								"com"
+							],
+							"path": [
+								"api",
+								"devicestatuschk"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Date",
+							"value": "Thu, 11 Sep 2025 08:15:52 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Apache/2.4.62 (Ubuntu)"
+						},
+						{
+							"key": "Vary",
+							"value": "Authorization"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "no-cache, private"
+						},
+						{
+							"key": "X-RateLimit-Limit",
+							"value": "60"
+						},
+						{
+							"key": "X-RateLimit-Remaining",
+							"value": "55"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Controll-Allow-Methods",
+							"value": "GET, POST"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Controll-Allow-Headers",
+							"value": "Accept,Authorization,Content-Type"
+						},
+						{
+							"key": "Set-Cookie",
+							"value": "cleartouchmedia_session=7VBeruoz7HDV5pU6oTig91IgXv9FIo1gcHAuK9Sh; expires=Thu, 11-Sep-2025 10:15:52 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5, max=97"
+						},
+						{
+							"key": "Connection",
+							"value": "Keep-Alive"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": 1,\n    \"msg\": \"data updated >>>> \",\n    \"uuoadd\": 1,\n    \"screenlogdata\": {\n        \"device_id\": \"3333\",\n        \"online_status\": \"1\",\n        \"created_at\": \"2025-09-11 04:15:52\",\n        \"app_log_method\": 0,\n        \"composition_id\": 0,\n        \"last_login\": \"2025-09-11 04:15:52\",\n        \"last_logout\": null\n    }\n}"
+				}
+			]
 		}
 	],
 	"event": [

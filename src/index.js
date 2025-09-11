@@ -1,4 +1,5 @@
 /* global ENACT_PACK_ISOMORPHIC */
+console.log('Application starting up...');
 import {createRoot, hydrateRoot} from 'react-dom/client';
 
 import App from './App';
