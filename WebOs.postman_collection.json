@@ -1,0 +1,397 @@
+{
+	"info": {
+		"_postman_id": "998242e8-0cb5-4f26-ad5d-3a6ced338b25",
+		"name": "WebOs",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "42542847"
+	},
+	"item": [
+		{
+			"name": "Screen Registration Token",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Add this script to the \"Tests\" tab of your screenRegiToken API request",
+							"",
+							"pm.test(\"Status should be 1\", function () {",
+							"    const jsonData = pm.response.json();",
+							"    pm.expect(jsonData.status).to.eql(1);",
+							"});",
+							"",
+							"pm.test(\"Response should contain bearer_token\", function () {",
+							"    const jsonData = pm.response.json();",
+							"    pm.expect(jsonData).to.have.property('bearer_token');",
+							"});",
+							"",
+							"// Extract and save the bearer token and device_id",
+							"const responseJson = pm.response.json();",
+							"",
+							"if (responseJson.bearer_token) {",
+							"    // Save the bearer token to collection variables",
+							"    pm.collectionVariables.set(\"bearer_token\", responseJson.bearer_token);",
+							"    ",
+							"    console.log(\"Bearer token saved:\", responseJson.bearer_token);",
+							"    console.log(\"Random number:\", responseJson.random_number);",
+							"    ",
+							"    // Optional: Save other response data",
+							"    pm.collectionVariables.set(\"random_number\", responseJson.random_number);",
+							"} else {",
+							"    console.log(\"No bearer token found in response\");",
+							"}",
+							"",
+							"// Extract device_id from the request body and save it",
+							"const requestBody = pm.request.body;",
+							"if (requestBody && requestBody.mode === 'urlencoded') {",
+							"    const deviceIdParam = requestBody.urlencoded.find(param => param.key === 'device_id');",
+							"    if (deviceIdParam && deviceIdParam.value) {",
+							"        pm.collectionVariables.set(\"device_id\", deviceIdParam.value);",
+							"        console.log(\"Device ID saved:\", deviceIdParam.value);",
+							"    }",
+							"} else if (requestBody && requestBody.mode === 'formdata') {",
+							"    const deviceIdParam = requestBody.formdata.find(param => param.key === 'device_id');",
+							"    if (deviceIdParam && deviceIdParam.value) {",
+							"        pm.collectionVariables.set(\"device_id\", deviceIdParam.value);",
+							"        console.log(\"Device ID saved:\", deviceIdParam.value);",
+							"    }",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "device_id",
+							"value": "3333",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/screenRegiToken"
+			},
+			"response": []
+		},
+		{
+			"name": "Update Screen Registration Token",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "device_id",
+							"value": "123",
+							"type": "text"
+						},
+						{
+							"key": "device_token",
+							"value": "14454sdad",
+							"type": "text"
+						},
+						{
+							"key": "device_model",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "device_os",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "device_manufacturer",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "apk_version",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "sdk_version",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "private_ip",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "public_ip",
+							"value": "45664",
+							"type": "text"
+						},
+						{
+							"key": "screen_id",
+							"value": "{{random_number}}",
+							"type": "text"
+						},
+						{
+							"key": "mac_address",
+							"value": "",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/updateScreenRegiToken"
+			},
+			"response": []
+		},
+		{
+			"name": "Composition Status Check",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "device_id",
+							"value": "{{device_id}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/compositionStatusCheck"
+			},
+			"response": []
+		},
+		{
+			"name": "Screen Details by Device ID",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "device_id",
+							"value": "{{device_id}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/screenDetailsBydeviceId"
+			},
+			"response": []
+		},
+		{
+			"name": "Composition Details by ID",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "composition_id",
+							"value": "{{device_id}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/compositionDetailsById"
+			},
+			"response": []
+		},
+		{
+			"name": "Composition Details by Composition ID",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "composition_id",
+							"value": "123",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/compositionDetailsByCompositionId"
+			},
+			"response": []
+		},
+		{
+			"name": "Media Details by Media ID",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "media_id",
+							"value": "123",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/mediaDetailsByMediaId"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Twitter API Data",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "media_id",
+							"value": "{{device_id}}",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/getTwitterApiData"
+			},
+			"response": []
+		},
+		{
+			"name": "Device Status Check",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer 1|brZrXfv13o9k4uPOl7kVQi1X4BJiZ6kWxD9WYfmy"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "device_id",
+							"value": "{{device_id}}",
+							"type": "text"
+						},
+						{
+							"key": "status",
+							"value": "1",
+							"type": "text"
+						}
+					]
+				},
+				"url": "https://demo.cleartouchmedia.com/api/devicestatuschk"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					"const bearerToken = pm.collectionVariables.get(\"bearer_token\");",
+					"const deviceId = pm.collectionVariables.get(\"device_id\");",
+					"",
+					"if (bearerToken) {",
+					"    console.log(\"Bearer token found:\", bearerToken);",
+					"    // Set the Authorization header for requests that need it",
+					"    pm.request.headers.add({",
+					"        key: \"Authorization\",",
+					"        value: `Bearer ${bearerToken}`",
+					"    });",
+					"} else {",
+					"    console.log(\"No bearer token found. Please run the screenRegiToken API first.\");",
+					"}",
+					"",
+					"if (deviceId) {",
+					"    console.log(\"Device ID found:\", deviceId);",
+					"    // Auto-fill device_id in request body if it exists",
+					"    const requestBody = pm.request.body;",
+					"    if (requestBody && requestBody.mode === 'urlencoded') {",
+					"        // Check if device_id parameter doesn't already exist",
+					"        const existingDeviceId = requestBody.urlencoded.find(param => param.key === 'device_id');",
+					"        if (!existingDeviceId) {",
+					"            requestBody.urlencoded.add({",
+					"                key: 'device_id',",
+					"                value: deviceId",
+					"            });",
+					"        }",
+					"    }",
+					"} else {",
+					"    console.log(\"No device ID found. It will be set after first API call.\");",
+					"}"
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "bearer_token",
+			"value": ""
+		},
+		{
+			"key": "random_number",
+			"value": ""
+		},
+		{
+			"key": "device_id",
+			"value": "",
+			"type": "string"
+		}
+	]
+}
