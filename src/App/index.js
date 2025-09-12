@@ -18,7 +18,6 @@ const AppBase = (props) => {
     const checkRegistration = async () => {
       CleartouchApiService.loadAuthData();
       if (CleartouchApiService.bearerToken) {
-        // Validate the token by making an API call
         const detailsResult = await CleartouchApiService.getScreenDetails();
         if (detailsResult.success) {
           console.log('Screen details:', detailsResult.data);
@@ -28,7 +27,6 @@ const AppBase = (props) => {
           console.log('Device info:', deviceInfo);
           console.log('View:', view);
         } else {
-          // Token is invalid, clear it and go to registration
           CleartouchApiService.clearAuthData();
           setView('registration');
         }

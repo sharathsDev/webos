@@ -1,8 +1,9 @@
 import ZoneRenderer from '../components/ZoneRenderer/ZoneRenderer';
 
-const GridLayout = ({ composition, mediaData }) => {
-  const zones = composition.zones || [];
-  const { rows = 2, columns = 2 } = composition.layout || {};
+const GridLayout = ({ zones, layout }) => {
+  if (!zones) return null;
+
+  const { rows = 2, columns = 2 } = layout || {};
 
   const gridStyle = {
     display: 'grid',
@@ -15,9 +16,9 @@ const GridLayout = ({ composition, mediaData }) => {
 
   return (
     <div style={gridStyle}>
-      {zones.map((zone) => (
-        <div key={zone.id} style={{ position: 'relative' }}>
-          <ZoneRenderer zone={zone} mediaData={mediaData} />
+      {Object.entries(zones).map(([zoneName, zoneMedia]) => (
+        <div key={zoneName} style={{ position: 'relative' }}>
+          <ZoneRenderer zoneMedia={zoneMedia} />
         </div>
       ))}
     </div>

@@ -1,98 +1,84 @@
-import {useEffect, useState, useCallback} from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import CleartouchApiService from '../services/CleartouchApiService';
 import LayoutManager from '../components/LayoutManager/LayoutManager';
 import Button from '@enact/sandstone/Button';
 
-const extractMediaIds = (compositionData) => {
-  const mediaIds = [];
-  if (compositionData.zones) {
-    compositionData.zones.forEach(zone => {
-      if (zone.media_id) {
-        mediaIds.push(zone.media_id);
-      }
-    });
+const processCompositionData = (mediaList) => {
+  if (!mediaList || mediaList.length === 0) {
+    return null;
   }
-  return mediaIds;
+  
+  console.log('mediaList==>', mediaList);
+  console.log('mediaList length==>', mediaList.length);
+  // Assume layout and composition_id are the same for all items.
+  const firstItem = mediaList[0];
+  const layoutType = firstItem.layout_type;
+  const compositionId = firstItem.composition_id;
+
+  const zones = mediaList.reduce((acc, mediaItem) => {
+    console.log('mediaItem==>', mediaItem);
+    const zone = mediaItem.zone_type;
+    if (!acc[zone]) {
+      acc[zone] = [];
+    }
+    acc[zone].push(mediaItem);
+    return acc;
+  }, {});
+
+  // Sort media within each zone by its position
+  for (const zone in zones) {
+    zones[zone].sort((a, b) => a.composition_position - b.composition_position);
+  }
+
+  return {
+    layout: { type: layoutType },
+    composition_id: compositionId,
+    zones: zones, // zones is now an object like { zone1: [...], zone2: [...] }
+  };
 };
 
-const extractTwitterMediaIds = (compositionData) => {
-  const twitterIds = [];
-  if (compositionData.zones) {
-    compositionData.zones.forEach(zone => {
-      if (zone.type === 'twitter' && zone.media_id) {
-        twitterIds.push(zone.media_id);
-      }
-    });
-  }
-  return twitterIds;
-};
 
-const CompositionPanel = ({onNavigateBack}) => {
+const CompositionPanel = ({ onNavigateBack }) => {
   const [composition, setComposition] = useState(null);
-  const [mediaData, setMediaData] = useState({});
-  const [twitterData, setTwitterData] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
 
-  const loadMediaData = useCallback(async (compositionData) => {
-    const mediaPromises = [];
-    const mediaIds = extractMediaIds(compositionData);
-
-    mediaIds.forEach(mediaId => {
-      mediaPromises.push(
-        CleartouchApiService.getMediaDetails(mediaId)
-      );
-    });
-
-    const twitterMediaIds = extractTwitterMediaIds(compositionData);
-    if (twitterMediaIds.length > 0) {
-      mediaPromises.push(
-        CleartouchApiService.getTwitterData(twitterMediaIds[0])
-      );
-    }
-
-    const results = await Promise.all(mediaPromises);
-
-    const mediaMap = {};
-    results.forEach((result, index) => {
-      if (result.success) {
-        if (index < mediaIds.length) {
-          mediaMap[mediaIds[index]] = result.data;
-        } else {
-          setTwitterData(result.data);
-        }
-      }
-    });
-
-    setMediaData(mediaMap);
-  }, []);
-
   const loadCompositionData = useCallback(async () => {
+    if (!isLoading) setIsLoading(true);
+
     try {
       const statusResult = await CleartouchApiService.checkCompositionStatus();
+      if (!statusResult.success) {
+        setComposition(null);
+        return;
+      }
 
-      if (statusResult.success && statusResult.data.composition_id) {
-        const compositionResult = await CleartouchApiService.getCompositionDetailsById(
-          statusResult.data.composition_id
-        );
+      const screenDetailsResult = await CleartouchApiService.getScreenDetails();
+      if (!screenDetailsResult.success || !screenDetailsResult.data?.data?.composition_id) {
+        setComposition(null);
+        return;
+      }
+      
+      const compositionId = screenDetailsResult.data.data.composition_id;
 
-        if (compositionResult.success) {
-          setComposition(compositionResult.data);
-          await loadMediaData(compositionResult.data);
-        }
+      const mediaDataResult = await CleartouchApiService.getCompositionMediaData(compositionId);
+
+      if (mediaDataResult.success && Array.isArray(mediaDataResult.data?.data)) {
+        const structuredComposition = processCompositionData(mediaDataResult.data.data);
+        setComposition(structuredComposition);
+      } else {
+        setComposition(null);
       }
     } catch (error) {
       console.error('Error loading composition data:', error);
+      setComposition(null);
     } finally {
       setIsLoading(false);
     }
-  }, [loadMediaData]);
+  }, [isLoading]);
 
   useEffect(() => {
     loadCompositionData();
-
-    const interval = setInterval(loadCompositionData, 30000); // Every 30 seconds
-    return () => clearInterval(interval);
-  }, [loadCompositionData]);
+  }, []);
 
   if (isLoading) {
     return <div className="loading">Loading composition...</div>;
@@ -101,18 +87,17 @@ const CompositionPanel = ({onNavigateBack}) => {
   if (!composition) {
     return (
       <div className="no-composition">
-        <h3>No composition available</h3>
+        <h3>No composition available or assigned to this device.</h3>
         <Button onClick={onNavigateBack}>Back to Dashboard</Button>
       </div>
     );
   }
 
+console.log('composition data==>', composition);
   return (
     <div className="composition-panel">
       <LayoutManager
         composition={composition}
-        mediaData={mediaData}
-        twitterData={twitterData}
       />
     </div>
   );

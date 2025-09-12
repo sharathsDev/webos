@@ -1,12 +1,14 @@
 import ZoneRenderer from '../components/ZoneRenderer/ZoneRenderer';
 
-const SingleZone = ({ composition, mediaData }) => {
-  const zone = composition.zones?.[0];
-  if (!zone) return <div className="zone-error">No zone defined for single layout</div>;
+const SingleZone = ({ zoneMedia }) => {
+  if (!zoneMedia || zoneMedia.length === 0) {
+    return <div className="zone-error">No media defined for this zone.</div>;
+  }
 
+  // The ZoneRenderer now receives the array of media items directly.
   return (
     <div style={{ width: '100%', height: '100%' }}>
-      <ZoneRenderer zone={zone} mediaData={mediaData} />
+      <ZoneRenderer zoneMedia={zoneMedia} />
     </div>
   );
 };

@@ -1,251 +1,169 @@
-import kind from '@enact/core/kind';
+import { useState, useEffect } from 'react';
 import PropTypes from 'prop-types';
-import {Image} from '@enact/sandstone/Image';
-import {Marquee} from '@enact/sandstone/Marquee';
-import {VideoPlayer} from '@enact/sandstone/VideoPlayer';
+import { Image } from '@enact/sandstone/Image';
+import { Marquee } from '@enact/sandstone/Marquee';
+import { VideoPlayer } from '@enact/sandstone/VideoPlayer';
 
-// Render a media zone (image)
-const renderMediaZone = (zone, mediaData) => {
-  const media = mediaData?.[zone.mediaId];
+// A base URL for media assets like images and videos. This might need to be configured.
+const MEDIA_BASE_URL = 'https://demo.cleartouchmedia.com/images/';
 
-  if (!media) {
-    return <div>No media selected</div>;
+const ZoneRenderer = ({ zoneMedia, style, ...rest }) => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  // This effect hook manages the timer to cycle through media items.
+  useEffect(() => {
+    // If there's no media or only one item, don't set a timer.
+    if (!zoneMedia || zoneMedia.length <= 1) {
+      return;
+    }
+
+    const currentItem = zoneMedia[currentIndex];
+    // Duration is in seconds, convert to milliseconds for setTimeout. Default to 5 seconds.
+    const duration = (parseInt(currentItem.duration, 10) || 5) * 1000;
+
+    const timer = setTimeout(() => {
+      // Advance to the next item, looping back to the start if at the end.
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % zoneMedia.length);
+    }, duration);
+
+    // Cleanup function: clear the timer if the component unmounts or dependencies change.
+    return () => clearTimeout(timer);
+  }, [currentIndex, zoneMedia]);
+
+
+  // Render a placeholder if the zone has no media assigned.
+  if (!zoneMedia || zoneMedia.length === 0) {
+    return (
+      <div style={{ ...style, width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        No media assigned to this zone.
+      </div>
+    );
   }
 
-  return (
-    <Image
-      src={media.url}
-      sizing="contain"
-      style={{
-        width: '100%',
-        height: '100%',
-        objectFit: 'contain'
-      }}
-    />
-  );
-};
+  const currentMediaItem = zoneMedia[currentIndex];
 
-// Render a video zone
-const renderVideoZone = (zone, mediaData) => {
-  const media = mediaData?.[zone.mediaId];
-
-  if (!media) {
-    return <div>No video selected</div>;
-  }
-
-  return (
-    <VideoPlayer
-      autoPlay
-      loop
-      muted
-      style={{
-        width: '100%',
-        height: '100%'
-      }}
-    >
-      <source src={media.url} type={`video/${media.format || 'mp4'}`} />
-    </VideoPlayer>
-  );
-};
-
-// Render a text zone
-const renderTextZone = (zone) => {
-  const { content = 'Text Zone', style = {} } = zone;
-  const textStyle = {
-    fontSize: style.fontSize || '24px',
-    color: style.color || '#fff',
-    textAlign: style.textAlign || 'center',
-    padding: '10px',
+  let content;
+  const zoneStyle = {
     width: '100%',
+    height: '100%',
+    backgroundColor: '#1a1a1a',
+    color: '#fff',
+    display: 'flex',
+    justifyContent: 'center',
+    alignItems: 'center',
+    overflow: 'hidden',
     ...style
   };
 
-  return (
-    <Marquee
-      alignment="center"
-      marqueeOn="render"
-      style={{
-        width: '100%',
-        height: '100%',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center'
-      }}
-    >
-      <div style={textStyle}>
-        {content}
-      </div>
-    </Marquee>
-  );
-};
+  // The switch now uses `app_type` from the media item itself.
+  switch (currentMediaItem.app_type) {
+    case 'image':
+      content = (
+        <Image
+          src={`${MEDIA_BASE_URL}${currentMediaItem.url}`}
+          sizing="contain"
+          style={{ width: '100%', height: '100%' }}
+        />
+      );
+      break;
 
-// Render a Twitter zone
-const renderTwitterZone = (zone, twitterData) => {
-  const { tweetId } = zone;
-  const tweet = twitterData?.[tweetId];
+    case 'video':
+      content = (
+        <VideoPlayer
+          autoPlay
+          muted
+          // We don't loop the video; the timer handles advancing to the next media item.
+          style={{ width: '100%', height: '100%' }}
+        >
+          <source src={`${MEDIA_BASE_URL}${currentMediaItem.url}`} type="video/mp4" />
+        </VideoPlayer>
+      );
+      break;
 
-  if (!tweet) {
-    return <div>No Twitter data available</div>;
+    case 'text_app':
+      // Apply background color from the media item to the zone container.
+      if (currentMediaItem.background_color) {
+        zoneStyle.backgroundColor = currentMediaItem.background_color;
+      }
+      content = (
+        <Marquee
+          alignment="center"
+          marqueeOn="render"
+          style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+        >
+          <div style={{
+            fontSize: `${currentMediaItem.scroll_font_size || 50}px`,
+            color: currentMediaItem.text_color || '#FFFFFF',
+            fontFamily: currentMediaItem.scroll_font_family || 'Arial'
+          }}>
+            {currentMediaItem.text}
+          </div>
+        </Marquee>
+      );
+      break;
+
+    // Cases for other app types can be added here.
+    case 'url':
+      // Use an iframe to embed the URL
+      content = (
+        <iframe
+          src={currentMediaItem.app_url}
+          width="100%"
+          height="100%"
+          frameBorder="0"
+          allowFullScreen
+          title="URL Content"
+        />
+      );
+      break;
+
+    case 'youtube': {
+      // Construct the YouTube embed URL and use an iframe
+      const videoId = currentMediaItem.youtube_video_ids;
+      const youtubeEmbedUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1`; // autoplay and mute are often needed
+      content = (
+        <iframe
+          src={youtubeEmbedUrl}
+          width="100%"
+          height="100%"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          title="YouTube Video"
+        />
+      );
+      break;
+    }
+    case 'weather': {
+      content = <div>Weather for {currentMediaItem.weather_location}</div>;
+      break;
+    }
+    case 'digital_clock': {
+      content = <div>Digital Clock ({currentMediaItem.timezone})</div>;
+      break;
+    }
+    default: {
+      content = <div>Unsupported app type: {currentMediaItem.app_type}</div>;
+      break;
+    }
   }
 
   return (
-    <div style={{
-      padding: '10px',
-      width: '100%',
-      height: '100%',
-      overflow: 'hidden',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center'
-    }}>
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        marginBottom: '10px'
-      }}>
-        <Image
-          src={tweet.user.profileImageUrl}
-          style={{
-            width: '48px',
-            height: '48px',
-            borderRadius: '50%',
-            marginRight: '10px'
-          }}
-        />
-        <div>
-          <div style={{ fontWeight: 'bold' }}>{tweet.user.name}</div>
-          <div style={{ opacity: 0.7 }}>@{tweet.user.screenName}</div>
-        </div>
-      </div>
-      <div style={{
-        fontSize: '18px',
-        marginBottom: '10px',
-        lineHeight: '1.4'
-      }}>
-        {tweet.text}
-      </div>
-      {tweet.mediaUrl && (
-        <div style={{
-          marginTop: '10px',
-          maxHeight: '60%',
-          display: 'flex',
-          justifyContent: 'center'
-        }}>
-          <Image
-            src={tweet.mediaUrl}
-            style={{
-              maxWidth: '100%',
-              maxHeight: '100%',
-              objectFit: 'contain'
-            }}
-          />
-        </div>
-      )}
+    <div {...rest} style={zoneStyle} className={`zone-${currentMediaItem.app_type}`}>
+      {content}
     </div>
   );
 };
 
-/**
- * ZoneRenderer component handles the rendering of different types of content
- * within a layout zone (e.g., images, videos, text, Twitter feeds, etc.)
- */
-const ZoneRenderer = kind({
-  name: 'ZoneRenderer',
-
-  propTypes: {
-    /**
-     * Zone configuration object
-     */
-    zone: PropTypes.shape({
-      id: PropTypes.string.isRequired,
-      type: PropTypes.oneOf(['media', 'text', 'twitter', 'video']).isRequired,
-      content: PropTypes.string,
-      mediaId: PropTypes.string,
-      style: PropTypes.object,
-      autoRefresh: PropTypes.bool,
-      refreshInterval: PropTypes.number
-    }).isRequired,
-
-    /**
-     * Media data for media zones
-     */
-    mediaData: PropTypes.object,
-
-    /**
-     * Twitter data for social media zones
-     */
-    twitterData: PropTypes.object,
-
-    /**
-     * Callback when the zone is clicked
-     */
-    onClick: PropTypes.func,
-
-    /**
-     * Custom styles for the zone container
-     */
-    style: PropTypes.object
-  },
-
-  defaultProps: {
-    onClick: () => {},
-    style: {}
-  },
-
-  styles: {
-    css: {
-      width: '100%',
-      height: '100%',
-      overflow: 'hidden',
-      position: 'relative'
-    },
-    className: 'zone-renderer'
-  },
-
-  render: ({zone, mediaData, twitterData, onClick, style, ...rest}) => {
-    const zoneStyle = {
-      width: '100%',
-      height: '100%',
-      backgroundColor: '#1a1a1a',
-      color: '#fff',
-      display: 'flex',
-      justifyContent: 'center',
-      alignItems: 'center',
-      overflow: 'hidden',
-      ...style,
-      ...zone.style
-    };
-
-    let content;
-
-    switch (zone.type) {
-      case 'media':
-        content = renderMediaZone(zone, mediaData);
-        break;
-      case 'video':
-        content = renderVideoZone(zone, mediaData);
-        break;
-      case 'text':
-        content = renderTextZone(zone);
-        break;
-      case 'twitter':
-        content = renderTwitterZone(zone, twitterData);
-        break;
-      default:
-        content = <div>Unsupported zone type: {zone.type}</div>;
-    }
-
-    return (
-      <div
-        {...rest}
-        style={zoneStyle}
-        onClick={onClick}
-        className={`zone-${zone.type}`}
-      >
-        {content}
-      </div>
-    );
-  }
-});
+ZoneRenderer.propTypes = {
+  /**
+   * An array of media items to be displayed in sequence in the zone.
+   */
+  zoneMedia: PropTypes.arrayOf(PropTypes.object).isRequired,
+  /**
+   * Custom styles for the zone container.
+   */
+  style: PropTypes.object
+};
 
 export default ZoneRenderer;
